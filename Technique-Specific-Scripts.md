@@ -2,7 +2,7 @@
 
 Scripts which needs to be shared between a small number of instruments usually based on a technique *held in techniques/\<technique name\>*.
 
-- [Reflectomers](reflectomers)
+- [Reflectometry](Reflectometry)
 - [SANS](SANS)
 
 
