@@ -1,6 +1,9 @@
 The instrument script repository provides a common repository for creating instrument scripts at ISIS. This wiki contains some documentation for the scripts and the process for editing those scripts.
 
-## Scripts
+## Code Repository
+
+There is a single code repository which contains the code for *all* instruments; this allows maximum amount of sharing of code. However the great power comes great responsibility; if you make an edit that could effect more than just your instrument think carefully. When you get the current code make sure you are getting changes that you want. 
+To help separate out the code from things you care about and things you don't 
 
 
 ### [Instrument Specific Scripts](Instrument-Specific-Scripts)
