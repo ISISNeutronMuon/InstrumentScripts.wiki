@@ -18,7 +18,7 @@ Scripts which could be useful on all instruments *held in general/\<module name\
 
 ## Processes
 
-### [Getting the Latest Version of the Code](Getting-the-Latest-Version-of-the-Code
+### [Getting the Latest Version of the Code](Getting-the-Latest-Version)
 
 How to download the latest version of the code onto your instrument.
 
