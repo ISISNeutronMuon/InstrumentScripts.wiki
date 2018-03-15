@@ -9,15 +9,15 @@ First look to see what the latest stable version is (shown next to label on the 
 
 Then update your local repository (this does not effect the code you have on your machine):
 
-    git fetch
+     git fetch
 
 Then looks at what will change when you update:
 
-   git diff <tag of the version you are changing to>
+    git diff <tag of the version you are changing to>
 
 If you are happy with the changes then do:
 
-   git checkout tags/<tag name>
+    git checkout tags/<tag name>
 
 ## Latest Master Version
 
@@ -31,11 +31,11 @@ Check the branch you are on it should be master:
 
 Then looks at what will change when you update:
 
-   git diff origin/master
+    git diff origin/master
 
 If you are happy with the changes then do:
 
-   git pull
+    git pull
 
 ## Trouble shooting
 
