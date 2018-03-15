@@ -1,3 +1,5 @@
+> [Wiki](Home)
+
 The instrument script repository provides a common repository for creating instrument scripts at ISIS. This wiki contains some documentation for the scripts and the process for editing those scripts.
 
 ## Code Repository
