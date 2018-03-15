@@ -42,14 +42,16 @@ If you are happy with the changes then do:
 ### I have local changes and git says pulling would overwrite them
 
 If you want to get rid of your local changes for ever do
-    1. Reset back to HEAD `git reset --hard HEAD`
-    1. Check for local file `git clean -n -f`
-    1. Remove local files `git clean -n -f`
+
+1. Reset back to HEAD `git reset --hard HEAD`
+1. Check for local file `git clean -n -f`
+1. Remove local files `git clean -n -f`
     
 If you want the local change
-    1. Stash the changes for after the pull `git stash`
-    1. Do the pull `git pull`
-    1. Unstash the changes `git stash pop`
-    1. Fix any conflict and add.
+
+1. Stash the changes for after the pull `git stash`
+1. Do the pull `git pull`
+1. Unstash the changes `git stash pop`
+1. Fix any conflict and add.
 
 
