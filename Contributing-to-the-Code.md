@@ -39,9 +39,9 @@ Finally you need to put your changes back onto the master branch. The easiest wa
 
 Ideally you now send the pull request to someone else to review. They should review the changes and if they are happy:
 
-1. Click merge 
-1. Confirm the merge
-1. Delete the branch (the branch can be undeleted but this keeps it neat)
+1. Click "Merge pull request"
+1. Add a comment and then click "Confirm merge"
+1. The click "Delete branch"; this removes the branch as an active branch it can be restored later if needed.
 
 
 
