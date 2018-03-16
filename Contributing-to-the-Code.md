@@ -32,7 +32,7 @@ Once you have started a change and are on your feature branch you can now edit t
 
 Finally you need to put your changes back onto the master branch. The easiest way to do this is to create a pull request. 
 
-1. Go to git hub.
+1. Go to [the code in git hub](https://github.com/ISISNeutronMuon/InstrumentScripts).
 1. Click "New Pull Request Button"
 1. Select your branch
 1. Add any details and click ok
