@@ -42,3 +42,9 @@ You should write tests for the code, this documents were and how.
 ### [Code Style](Code-Style)
 
 This is the suggested code style, follow if possible.
+
+## TODO - If requested
+
+- Create a git hook to enforce name in commit comments, if committing as instrument user? This may not be possible.
+- Create a Jenkins build
+- Create a document compiler and place for documents to live (add links in wiki)
