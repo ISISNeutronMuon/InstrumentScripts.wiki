@@ -25,7 +25,7 @@ Once you have started a change and are on your feature branch you can now edit t
     1. Add all changed files including untracked files `git add -A`
     1. Add a specific file `git add <full path of the file>`
 1. Check what will be committed `git status` those in green will be committed.
-1. Commit the changes to local repository `git commit -m"<message describing commit> <your name>"`
+1. Commit the changes to local repository `git commit -m"<message describing commit> (<your name>)"`
 1. Push the changes to the central repository `git push`
 
 ## Finishing the Changes
