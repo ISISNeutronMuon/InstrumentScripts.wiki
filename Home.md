@@ -34,3 +34,11 @@ How, when and why to edit this wiki.
 ### [Contributing to the Code](Contributing-to-the-Code)
 
 How to contribute to the code.
+
+### [Testing the Code](Testing-the-Code)
+
+You should write tests for the code, this documents were and how.
+
+### [Code Style](Code-Style)
+
+This is the suggested code style, follow if possible.
