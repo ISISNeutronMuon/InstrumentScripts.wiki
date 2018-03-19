@@ -37,6 +37,10 @@ How to contribute to the code.
 
 You should write tests for the code, this documents were and how.
 
+### [Code Techniques](Code-Techniques)
+
+Common and useful ways of coding scripts, e.g. how to make a script which works on multiple instruments but with an instrument specific code.
+
 ### [Code Style](Code-Style)
 
 This is the suggested code style, follow if possible.
