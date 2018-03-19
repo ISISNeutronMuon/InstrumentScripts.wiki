@@ -5,20 +5,19 @@ The instrument script repository provides a common repository for creating instr
 ## Code Repository
 
 There is a single code repository which contains the code for *all* instruments; this allows maximum amount of sharing of code. However, with great power comes great responsibility; if you make an edit that could effect more than just your instrument think carefully. When you get the current code make sure you are getting changes that you want. 
-The directory structure should help separate out changes that effect you. All the code lives in the directory `c:\Instrument\Scripts` and within this the directories are as follows.
+The directory structure should help separate out changes that effect you. All the code lives in the directory `c:\Instrument\scripts` and within this the directories are as follows.
 
 ### [Instrument Specific Scripts](Instrument-Specific-Scripts)
 
-Scripts which are used on a single instrument *held in instrument/\<instrument name\>* 
+Scripts which are used on a single instrument (`scripts\instrument\<instrument name>`).
 
 ### [Technique Specific Scripts](Technique-Specific-Scripts)
 
-Scripts which needs to be shared between a small number of instruments usually based on a technique *held in techniques/\<technique name\>*
+Scripts which needs to be shared between a small number of instruments usually based on a technique (`scripts\techniques\<technique name>`)
 
 ### [General Scripts](General-Scripts)
 
-Scripts which could be useful on all instruments *held in general/\<module name\>*
-
+Scripts which could be useful on all instruments (`scripts\general/<module name>`)
 
 ## Processes
 
