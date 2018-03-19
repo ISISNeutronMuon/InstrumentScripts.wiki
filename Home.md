@@ -17,7 +17,7 @@ Scripts which needs to be shared between a small number of instruments usually b
 
 ### [General Scripts](General-Scripts)
 
-Scripts which could be useful on all instruments (`scripts\general/<module name>`)
+Scripts which could be useful on all instruments (`scripts\general\<module name>`)
 
 ## Processes
 
