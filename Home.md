@@ -50,4 +50,4 @@ This is the suggested code style, follow if possible.
 - Create a git hook to enforce name in commit comments, if committing as instrument user? This may not be possible.
 - Create a Jenkins build
 - Create a document compiler and place for documents to live (add links in wiki)
-- Add integration into genie_python
+- Add integration into genie_python (add path `c:\instrument\setting\*`)
