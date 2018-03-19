@@ -4,9 +4,8 @@ The instrument script repository provides a common repository for creating instr
 
 ## Code Repository
 
-There is a single code repository which contains the code for *all* instruments; this allows maximum amount of sharing of code. However the great power comes great responsibility; if you make an edit that could effect more than just your instrument think carefully. When you get the current code make sure you are getting changes that you want. 
-To help separate out the code from things you care about and things you don't 
-
+There is a single code repository which contains the code for *all* instruments; this allows maximum amount of sharing of code. However, with great power comes great responsibility; if you make an edit that could effect more than just your instrument think carefully. When you get the current code make sure you are getting changes that you want. 
+The directory structure should help separate out changes that effect you. All the code lives in the directory `c:\Instrument\Scripts` and within this the directories are as follows.
 
 ### [Instrument Specific Scripts](Instrument-Specific-Scripts)
 
