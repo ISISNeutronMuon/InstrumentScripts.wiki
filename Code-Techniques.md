@@ -21,8 +21,9 @@ or
 ```python
 
 try:
+    import importlib
     module_name = "{}.measurement".format(g.get_instrument_py_name())
-    my_measurement = __import__(module_name)
+    my_measurement = importlib.import_module(module_name)
 except ImportError:
     print("Can not import measurement for the instrument {}".format(g.get_instrument_py_name()))
 
