@@ -19,9 +19,10 @@ else
 or
 
 ```python
+import importlib
+
 
 try:
-    import importlib
     module_name = "{}.measurement".format(g.get_instrument_py_name())
     my_measurement = importlib.import_module(module_name)
 except ImportError:
