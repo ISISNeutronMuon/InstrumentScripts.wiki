@@ -2,3 +2,5 @@
 
 Generalised scanning routines.
 
+A version of the [scans library](https://pygenie-scans.readthedocs.io)
+
