@@ -1,3 +1,5 @@
+> [Wiki](Home) > [Technique Specific Scripts](Technique-Specific-Scripts) > [Muon](Muon)
+
 # Background Block Graph
 
 The background block graph creates a single graph which plots the setpoint and value of a block in a background thread. The plot will be cleared when a new run is started. It is intended to be added to the init in an instrument script so that it starts when a new scripting window is started. For example in `init_emu.py`:
