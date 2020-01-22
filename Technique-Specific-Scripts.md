@@ -4,7 +4,7 @@ Scripts which needs to be shared between a small number of instruments usually b
 
 - [Reflectometry](Reflectometry)
 - [SANS](SANS)
-- [Muon](Muon instruments)
+- [Muon instruments](Muon)
 
 
 
