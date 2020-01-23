@@ -2,7 +2,7 @@
 
 # Background Block Graph
 
-The background block graph creates a single graph which plots the setpoint and value of a block in a background thread. The plot will be cleared when a new run is started. It is intended to be added to the init in an instrument script so that it starts when a new scripting window is started. For example in `init_emu.py`:
+The background block graph creates a single graph which plots multiple blocks in a background, i.e. users can still use the scripting console. The plot will be cleared when a new run is started. It is intended to be added to the init function in an instrument script so that it starts when a new scripting window is started. For example in `init_emu.py`:
 
 ```
 import sys
@@ -12,17 +12,20 @@ sys.path.insert(0, os.path.abspath(os.path.join(r"C:\\", "Instrument", "scripts"
 
 from genie_python import genie as g
 from technique.muon.background_plot import BackgroundBlockPlot
+background_plot = None
 
 def init(inst):
-    background_plot=BackgroundBlockPlot("Sample_Temperature", "Temperature").start()
+    global background_plot
+    background_plot=BackgroundBlockPlot((("Temp_Sample", "value"), ("Temp_SP", "set point")), "Temperature").start()
 
 ... 
 ```
 
 ## Features
 
-- Plot contains line plots of temperature against time for a blocks setpoint and value
-- Invalid or disconnected PV points will not be plotted
+- Plot contains multiple line plots of a blocks value against time
+    - values are taken at a regular interval (not when they change)
+- Invalid or disconnected PV values will not be plotted
     - currently this is indicated by a break in the line
 - Plot will clear when new run is begun
 - Plot will indicate if no data can be plotted on start
@@ -45,5 +48,3 @@ The design has tried to keep the graph plotting, data recording and block specif
 - `get_data_set_labels`: tuple of labels for the data legend
 - `should_clear_plot`: Return True if the plot should be cleared this update
 - `clear_plot`: Perform the clearing of the plot
-
-
