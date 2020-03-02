@@ -2,24 +2,7 @@
 
 # Background Block Graph
 
-The background block graph creates a single graph which plots multiple blocks in a background, i.e. users can still use the scripting console. The plot will be cleared when a new run is started. It is intended to be added to the init function in an instrument script so that it starts when a new scripting window is started. For example in `init_emu.py`:
-
-```
-import sys
-import os
-
-sys.path.insert(0, os.path.abspath(os.path.join(r"C:\\", "Instrument", "scripts")))
-
-from genie_python import genie as g
-from technique.muon.background_plot import BackgroundBlockPlot
-background_plot = None
-
-def init(inst):
-    global background_plot
-    background_plot=BackgroundBlockPlot((("Temp_Sample", "value"), ("Temp_SP", "set point")), "Temperature").start()
-
-... 
-```
+The background block graph creates a single graph which plots multiple blocks. The plot will be cleared when a new run is started. It is intended to be added to the background script run from the [background script ioc](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Background-Script-IOC). 
 
 ## Features
 
@@ -29,12 +12,8 @@ def init(inst):
     - currently this is indicated by a break in the line
 - Plot will clear when new run is begun
 - Plot will indicate if no data can be plotted on start
-    - currently writes a message to screen ever 300s
+    - currently writes a message to the screen ever 300s
 - If a plot is already written then a new plot will not be created (even from a different client)
-
-## Known Bugs:
-
-- If more than 6 other plots are created then this plot will disappear from the 
 
 ## Extension Points
 
