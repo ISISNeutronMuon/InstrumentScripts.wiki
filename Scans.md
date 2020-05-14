@@ -2,5 +2,5 @@
 
 Generalised scanning routines.
 
-A version of the [scans library](https://github.com/PyGenie-Scans/Scans) the [documentation](https://pygenie-scans.readthedocs.io).
+[Detailed documentation of general features](https://instrumentscripts.readthedocs.io/en/latest/index.html).
 
