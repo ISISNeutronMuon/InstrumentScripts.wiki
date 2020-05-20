@@ -33,4 +33,4 @@ The design has tried to keep the graph plotting, data recording and block specif
 
 The file format is defined in the overloadable `start_new_data_file` method. For `BackgroundBlockPlot` example, the file starts with a header. The header lines are denoted with a `#` comment character, and contain the run number and axis labels supplied on class instantiation. 
 
-The data is then saved in a CSV format, with the first column being a timestamp in ISO formatting. 
+The data is then saved in a CSV format, with the first column being a timestamp in ISO formatting. Subsequent columns then contain the axis data which has been plotted.
