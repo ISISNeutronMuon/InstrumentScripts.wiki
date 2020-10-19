@@ -43,7 +43,7 @@ run_buttons()
 
 In the function you write, it is good to set the status (must be less than 40 characters) throughout the call - this will be shown on the user interface so that a user can follow the progress of the function being run.
 
-There is also an OPI (`User buttons`) provided to click on the buttons which can be added to your device screens or a synoptic. You can also access the pvs to add them as blocks they are of the form `IN:<instrument>:PARS:USER:BUTTON0`.
+There is also an OPI (`User buttons`) provided to click on the buttons which can be added to your device screens or a synoptic. You can also access the pvs to add them as blocks: the PVS are of the form `IN:<instrument>:PARS:USER:BUTTON0`. You can then trigger the buttons programmatically using a cset: `g.cset("my_button_block", 1)` would trigger the button. 
 
 ## API
 
