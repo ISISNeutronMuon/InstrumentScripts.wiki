@@ -12,7 +12,7 @@ The background block graph creates a single graph which plots multiple blocks. T
     - currently this is indicated by a break in the line
 - Plot will clear when new run is begun
 - Plot will indicate if no data can be plotted on start
-    - currently writes a message to the screen ever 300s
+    - currently writes a message to the screen every 300s
 - If a plot is already written then a new plot will not be created (even from a different client)
 
 ## Extension Points
