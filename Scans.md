@@ -7,4 +7,6 @@ Generalised scanning routines.
 # Extra Information
 
 - [Fitting](Scans_fitting)
+- [Plotting Extension](Scans_plotting_extension)
+
 
