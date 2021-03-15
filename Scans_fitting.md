@@ -16,6 +16,7 @@ The module uses inheritance to make more and more specific fitting. The current 
         - `DampedOscillatorFit`
         - `ErfFit`
         - `TopHatFit`
+        - `SlitScanFit`
 
 ### `CurveFit`
 
