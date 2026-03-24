@@ -2,7 +2,7 @@
 
 # Background Block Graph
 
-The background block graph creates a single graph which plots multiple blocks. The plot will be cleared when a new run is started. It is intended to be added to the background script run from the [background script ioc](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Background-Script-IOC). 
+The background block graph creates a single graph which plots multiple blocks. The plot will be cleared when a new run is started. It is intended to be added to the background script run from the [background script ioc](https://isiscomputinggroup.github.io/ibex_developers_manual/specific_iocs/other/Background-Script-IOC.html). 
 
 ## Features
 
